@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://70592699-afk.github.io/ferreteria-huayna-obras/sitemap.xml

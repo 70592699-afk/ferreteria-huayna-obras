@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es-PE" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto y cotización | Ferretería Huayna Obras en Huancayo</title>
+  <meta name="description" content="Pide tu cotización de materiales de construcción con reparto en Huancayo. Formulario, dirección, horario y WhatsApp.">
+  <meta name="keywords" content="cotización de materiales, ferretería Huancayo contacto, reparto a obra">
+  <meta name="author" content="Antony Gonzales">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1D4E89">
+  <link rel="canonical" href="https://70592699-afk.github.io/ferreteria-huayna-obras/contacto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Contacto y cotización | Ferretería Huayna Obras en Huancayo">
+  <meta property="og:description" content="Pide tu cotización de materiales de construcción con reparto en Huancayo. Formulario, dirección, horario y WhatsApp.">
+  <meta property="og:url" content="https://70592699-afk.github.io/ferreteria-huayna-obras/contacto.html">
+  <meta property="og:image" content="https://70592699-afk.github.io/ferreteria-huayna-obras/img/hero-1200.jpg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" href="css/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="css/fonts/roboto-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/cotizacion.js" defer></script>
+  <script src="js/validacion.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="franja">
+      <div class="container franja-fila">
+        <p>Huancayo, Junín. Lunes a sábado, 7:00 a. m. a 6:00 p. m.</p>
+        <a href="https://wa.me/51900000000?text=Hola%2C%20quiero%20cotizar%20materiales%20para%20mi%20obra" target="_blank" rel="noopener">Escríbenos por WhatsApp<span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+      </div>
+    </div>
+    <nav class="navbar principal" aria-label="Menú principal">
+      <div class="container principal-fila">
+        <a class="navbar-brand marca" href="index.html">
+          <svg class="marca-logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="6" fill="#1D4E89"/><path d="M7 11h12v7H7zM21 11h12v7H21zM7 20h6v7H7zM15 20h12v7H15zM29 20h4v7h-4z" fill="#fff"/><path d="M7 30h26v3H7z" fill="#F4B400"/></svg>
+          <span>Ferretería <strong>Huayna Obras</strong></span>
+        </a>
+        <button class="navbar-toggler boton-menu" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          <span>Menú</span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav menu-lista">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">Preguntas</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contacto.html" aria-current="page">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="wincha" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="encabezado plano">
+      <div class="container">
+        <h1>Contacto y cotizaciones</h1>
+        <p class="entrada">Cuéntanos qué materiales necesitas y para cuándo.</p>
+      </div>
+    </section>
+
+    <section class="seccion" id="cotizacion" aria-labelledby="form-titulo">
+      <div class="container contacto-rejilla">
+        <div>
+          <h2 id="form-titulo">Pide tu cotización</h2>
+          <p>Todos los campos son obligatorios. El envío es simulado: tus datos no se guardan ni se transmiten.</p>
+          <form id="form-cotizacion" class="card formulario" action="contacto.html" method="get">
+            <div class="card-body campos">
+              <p id="resumen-errores" class="alert alert-danger ancho" role="alert" tabindex="-1" hidden></p>
+            <div class="campo ancho">
+              <label class="form-label" for="nombre">Nombre o razón social</label>
+              <input class="form-control" type="text" id="nombre" name="nombre" required minlength="3" maxlength="80" autocomplete="name" aria-describedby="nombre-error">
+              <p class="error" id="nombre-error"></p>
+            </div>
+            <div class="campo ">
+              <label class="form-label" for="documento">DNI o RUC</label>
+              <input class="form-control" type="text" id="documento" name="documento" required pattern="[0-9]{8}|[0-9]{11}" maxlength="11" inputmode="numeric" aria-describedby="documento-ayuda documento-error">
+              <p class="form-text" id="documento-ayuda">DNI: 8 dígitos. RUC: 11 dígitos. Usa datos ficticios.</p>
+              <p class="error" id="documento-error"></p>
+            </div>
+            <div class="campo ">
+              <label class="form-label" for="celular">Celular</label>
+              <input class="form-control" type="tel" id="celular" name="celular" required pattern="9[0-9]{8}" maxlength="9" inputmode="numeric" autocomplete="tel" aria-describedby="celular-ayuda celular-error">
+              <p class="form-text" id="celular-ayuda">9 dígitos que empiezan con 9.</p>
+              <p class="error" id="celular-error"></p>
+            </div>
+            <div class="campo ">
+              <label class="form-label" for="distrito">Distrito de la obra</label>
+              <select class="form-select" id="distrito" name="distrito" required aria-describedby="distrito-error"><option value="">Selecciona un distrito</option><option>Huancayo</option><option>El Tambo</option><option>Chilca</option><option>Pilcomayo</option><option>Huancán</option><option>San Agustín de Cajas</option><option>Sapallanga</option><option>San Jerónimo de Tunán</option><option>Otro distrito</option></select>
+              <p class="error" id="distrito-error"></p>
+            </div>
+            <div class="campo ">
+              <label class="form-label" for="fecha">Fecha de entrega</label>
+              <input class="form-control" type="date" id="fecha" name="fecha" required aria-describedby="fecha-ayuda fecha-error">
+              <p class="form-text" id="fecha-ayuda">Desde hoy en adelante.</p>
+              <p class="error" id="fecha-error"></p>
+            </div>
+            <div class="campo ancho">
+              <label class="form-label" for="materiales">Materiales requeridos</label>
+              <textarea class="form-control" id="materiales" name="materiales" rows="4" required minlength="5" maxlength="600" aria-describedby="materiales-ayuda materiales-error"></textarea>
+              <p class="form-text" id="materiales-ayuda">Ejemplo: 20 bolsas de cemento y 1 millar de ladrillo.</p>
+              <p class="error" id="materiales-error"></p>
+            </div>
+            <div class="campo ancho">
+              <label class="form-label" for="mensaje">Mensaje</label>
+              <textarea class="form-control" id="mensaje" name="mensaje" rows="3" required minlength="10" maxlength="600" aria-describedby="mensaje-ayuda mensaje-error"></textarea>
+              <p class="form-text" id="mensaje-ayuda">Referencia de la obra, horario de recepción u otra indicación.</p>
+              <p class="error" id="mensaje-error"></p>
+            </div>
+              <div class="ancho">
+                <button class="btn btn-accion btn-lg" type="submit">Enviar cotización</button>
+              </div>
+            </div>
+          </form>
+          <div id="confirmacion" class="alert alert-success" role="status" tabindex="-1" hidden></div>
+        </div>
+        <aside class="datos card" aria-labelledby="datos-titulo">
+          <div class="card-body">
+            <h2 id="datos-titulo">Tienda y almacén</h2>
+            <h3>Dirección</h3>
+            <address>Av. Los Constructores 000, El Tambo, Huancayo, Junín (dirección ficticia)</address>
+            <h3>Horario</h3>
+            <p>Lunes a sábado: 7:00 a. m. a 6:00 p. m.<br>Domingo: cerrado</p>
+            <h3>WhatsApp</h3>
+            <p>900 000 000 (número ficticio)</p>
+            <a class="btn btn-linea" href="https://wa.me/51900000000?text=Hola%2C%20quiero%20cotizar%20materiales%20para%20mi%20obra" target="_blank" rel="noopener">Abrir WhatsApp<span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="seccion seccion-blanca" aria-labelledby="recorrido-titulo">
+      <div class="container">
+        <h2 id="recorrido-titulo">Así llega tu pedido</h2>
+        <ul class="fila-tarjetas">
+          <li class="card">
+          <picture>
+            <source type="image/webp" srcset="img/galeria/mostrador-480.webp 480w, img/galeria/mostrador-800.webp 800w" sizes="(min-width: 768px) 33vw, 100vw">
+            <img class="img-ajustada" src="img/galeria/mostrador-800.jpg" srcset="img/galeria/mostrador-480.jpg 480w, img/galeria/mostrador-800.jpg 800w" sizes="(min-width: 768px) 33vw, 100vw" width="800" height="600" alt="Ilustración de referencia: cliente cotizando en el mostrador" loading="lazy" decoding="async">
+          </picture>
+            <div class="card-body"><h3 class="card-title">1. Cotizas</h3><p class="card-text">Revisamos tu lista de materiales.</p></div>
+          </li>
+          <li class="card">
+          <picture>
+            <source type="image/webp" srcset="img/galeria/agregados-480.webp 480w, img/galeria/agregados-800.webp 800w" sizes="(min-width: 768px) 33vw, 100vw">
+            <img class="img-ajustada" src="img/galeria/agregados-800.jpg" srcset="img/galeria/agregados-480.jpg 480w, img/galeria/agregados-800.jpg 800w" sizes="(min-width: 768px) 33vw, 100vw" width="800" height="600" alt="Ilustración de referencia: cemento, arena y piedra listos para despacho" loading="lazy" decoding="async">
+          </picture>
+            <div class="card-body"><h3 class="card-title">2. Preparamos</h3><p class="card-text">Separamos el pedido en el almacén.</p></div>
+          </li>
+          <li class="card">
+          <picture>
+            <source type="image/webp" srcset="img/galeria/camion-480.webp 480w, img/galeria/camion-800.webp 800w" sizes="(min-width: 768px) 33vw, 100vw">
+            <img class="img-ajustada" src="img/galeria/camion-800.jpg" srcset="img/galeria/camion-480.jpg 480w, img/galeria/camion-800.jpg 800w" sizes="(min-width: 768px) 33vw, 100vw" width="800" height="600" alt="Ilustración de referencia: camión de reparto cargado de ladrillos" loading="lazy" decoding="async">
+          </picture>
+            <div class="card-body"><h3 class="card-title">3. Repartimos</h3><p class="card-text">Llevamos el material a tu obra.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="container pie-fila">
+      <section class="pie-columna" aria-labelledby="pie-marca">
+        <h2 id="pie-marca">Ferretería Huayna Obras</h2>
+        <p>Todo para tu obra, en un solo lugar.</p>
+      </section>
+      <section class="pie-columna" aria-labelledby="pie-datos">
+        <h2 id="pie-datos">Visítanos</h2>
+        <address>Av. Los Constructores 000, El Tambo, Huancayo<br>(dirección ficticia)</address>
+        <a href="https://wa.me/51900000000?text=Hola%2C%20quiero%20cotizar%20materiales%20para%20mi%20obra" target="_blank" rel="noopener">WhatsApp 900 000 000 (ficticio)<span class="visually-hidden">, se abre en otra pestaña</span></a>
+      </section>
+      <nav class="pie-columna" aria-label="Enlaces del pie">
+        <h2>Atajos</h2>
+        <ul>
+          <li><a href="catalogo.html#calculadora">Calculadora de muros</a></li>
+          <li><a href="contacto.html#cotizacion">Pedir cotización</a></li>
+          <li><a href="faq.html">Preguntas frecuentes</a></li>
+          <li><a href="galeria.html#creditos">Créditos de imágenes</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="container pie-legal">Empresa ficticia creada para el curso Desarrollo Web I (2026). Precios, datos y personas son inventados con fines académicos.</p>
+  </footer>
+  <aside aria-label="Cotización y contacto rápido">
+  <div class="dock">
+    <button type="button" class="btn btn-accion dock-cot" data-abrir-cot aria-haspopup="dialog">Mi cotización <span class="dock-n" data-cot-n>0</span><span class="visually-hidden"> productos en la lista</span></button>
+    <a class="btn btn-wa" href="https://wa.me/51900000000?text=Hola%2C%20quiero%20cotizar%20materiales%20para%20mi%20obra" target="_blank" rel="noopener">WhatsApp<span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+  </div>
+  <p id="aviso-cot" class="toast-cot" role="status"></p>
+  <dialog id="panel-cot" class="panel-cot" aria-labelledby="panel-cot-titulo">
+    <div class="panel-caja">
+      <div class="panel-cab">
+        <h2 id="panel-cot-titulo">Mi cotización</h2>
+        <button type="button" class="btn btn-light" data-cerrar-cot>Cerrar</button>
+      </div>
+      <div id="panel-cot-cuerpo" class="panel-cuerpo"></div>
+      <div class="panel-pie">
+        <p class="panel-total">Total referencial: <strong id="panel-cot-total">S/ 0.00</strong></p>
+        <div class="panel-acciones" hidden>
+          <button type="button" class="btn btn-linea" data-vaciar-cot>Vaciar lista</button>
+          <a class="btn btn-accion" href="contacto.html?cotizacion=1#cotizacion">Pedir cotización formal</a>
+        </div>
+        <p class="panel-nota">Precios referenciales. El total no incluye reparto. La lista se guarda solo en este navegador.</p>
+      </div>
+    </div>
+  </dialog>
+  </aside>
+</body>
+</html>

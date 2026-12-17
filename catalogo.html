@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es-PE" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo y calculadora de muros | Ferretería Huayna Obras</title>
+  <meta name="description" content="Precios referenciales de cemento, ladrillos, fierro, tuberías, pinturas y herramientas. Calcula los materiales de tu muro.">
+  <meta name="keywords" content="catálogo ferretería, precio cemento Huancayo, calculadora de ladrillos">
+  <meta name="author" content="Antony Gonzales">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1D4E89">
+  <link rel="canonical" href="https://70592699-afk.github.io/ferreteria-huayna-obras/catalogo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Catálogo y calculadora de muros | Ferretería Huayna Obras">
+  <meta property="og:description" content="Precios referenciales de cemento, ladrillos, fierro, tuberías, pinturas y herramientas. Calcula los materiales de tu muro.">
+  <meta property="og:url" content="https://70592699-afk.github.io/ferreteria-huayna-obras/catalogo.html">
+  <meta property="og:image" content="https://70592699-afk.github.io/ferreteria-huayna-obras/img/hero-1200.jpg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" href="css/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="css/fonts/roboto-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/cotizacion.js" defer></script>
+  <script src="js/productos.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/calculadora.js" defer></script>
+  <script src="js/calculadora-ui.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="franja">
+      <div class="container franja-fila">
+        <p>Huancayo, Junín. Lunes a sábado, 7:00 a. m. a 6:00 p. m.</p>
+        <a href="https://wa.me/51900000000?text=Hola%2C%20quiero%20cotizar%20materiales%20para%20mi%20obra" target="_blank" rel="noopener">Escríbenos por WhatsApp<span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+      </div>
+    </div>
+    <nav class="navbar principal" aria-label="Menú principal">
+      <div class="container principal-fila">
+        <a class="navbar-brand marca" href="index.html">
+          <svg class="marca-logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="6" fill="#1D4E89"/><path d="M7 11h12v7H7zM21 11h12v7H21zM7 20h6v7H7zM15 20h12v7H15zM29 20h4v7h-4z" fill="#fff"/><path d="M7 30h26v3H7z" fill="#F4B400"/></svg>
+          <span>Ferretería <strong>Huayna Obras</strong></span>
+        </a>
+        <button class="navbar-toggler boton-menu" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          <span>Menú</span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav menu-lista">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html" aria-current="page">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">Preguntas</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="wincha" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="encabezado plano">
+      <div class="container">
+        <h1>Catálogo de materiales</h1>
+        <p class="entrada">Filtra por categoría o busca por nombre. Los precios son ficticios y referenciales.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="productos-titulo">
+      <div class="container">
+        <h2 id="productos-titulo">Productos</h2>
+        <div class="controles">
+          <div class="buscador">
+            <label class="form-label" for="buscar">Buscar por nombre</label>
+            <input class="form-control" type="search" id="buscar" placeholder="Ejemplo: cemento" autocomplete="off">
+          </div>
+          <div class="orden">
+            <label class="form-label" for="orden">Ordenar por</label>
+            <select class="form-select" id="orden">
+              <option value="original">Orden del catálogo</option>
+              <option value="precio-asc">Precio: de menor a mayor</option>
+              <option value="precio-desc">Precio: de mayor a menor</option>
+              <option value="nombre">Nombre: de la A a la Z</option>
+            </select>
+          </div>
+          <div class="filtros" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="btn btn-filtro" data-categoria="todas" aria-pressed="true">Todas</button>
+            <button type="button" class="btn btn-filtro" data-categoria="Cemento y agregados" aria-pressed="false">Cemento y agregados</button>
+            <button type="button" class="btn btn-filtro" data-categoria="Fierro y ladrillos" aria-pressed="false">Fierro y ladrillos</button>
+            <button type="button" class="btn btn-filtro" data-categoria="Gasfitería y electricidad" aria-pressed="false">Gasfitería y electricidad</button>
+            <button type="button" class="btn btn-filtro" data-categoria="Pinturas y herramientas" aria-pressed="false">Pinturas y herramientas</button>
+          </div>
+        </div>
+        <p id="conteo" class="conteo" role="status"></p>
+        <div id="catalogo" class="rejilla-catalogo">
+          <p class="estado">Cargando productos…</p>
+        </div>
+        <noscript><p>Activa JavaScript para ver el catálogo.</p></noscript>
+      </div>
+    </section>
+
+    <section class="seccion plano" id="calculadora" aria-labelledby="calc-titulo">
+      <div class="container">
+        <h2 id="calc-titulo">Calculadora de materiales para muros</h2>
+        <p class="entrada">Estima cuántos ladrillos y bolsas de cemento necesitas, y cuánto costarían con los precios del catálogo.</p>
+        <div class="calc">
+          <form id="form-calculadora" class="calc-form card" novalidate>
+            <div class="card-body">
+              <div class="campo">
+                <label class="form-label" for="metros">Área del muro en metros cuadrados</label>
+                <input class="form-control" type="number" id="metros" name="metros" min="1" max="5000" step="0.01" inputmode="decimal" required aria-describedby="metros-ayuda metros-error">
+                <p class="form-text" id="metros-ayuda">Largo por alto, descontando puertas y ventanas.</p>
+                <p class="error" id="metros-error"></p>
+              </div>
+              <div class="campo">
+                <label class="form-label" for="tipo">Tipo de ladrillo y aparejo</label>
+                <select class="form-select" id="tipo" name="tipo" required aria-describedby="tipo-error"></select>
+                <p class="error" id="tipo-error"></p>
+              </div>
+              <div class="campo">
+                <label class="form-label" for="desperdicio">Margen de desperdicio (%)</label>
+                <input class="form-control" type="number" id="desperdicio" name="desperdicio" min="0" max="20" step="1" required aria-describedby="desperdicio-error">
+                <p class="error" id="desperdicio-error"></p>
+              </div>
+              <button class="btn btn-accion btn-lg w-100" type="submit">Calcular materiales</button>
+            </div>
+          </form>
+          <div class="calc-salida">
+            <figure class="muro">
+              <svg id="muro-dibujo" viewBox="0 0 480 210" role="img" aria-labelledby="muro-leyenda"></svg>
+              <figcaption id="muro-leyenda">Vista del aparejo elegido (esquema sin escala exacta).</figcaption>
+            </figure>
+            <div id="resultado" class="resultado" aria-live="polite" aria-atomic="true">
+              <p>Completa los datos y presiona «Calcular materiales».</p>
+            </div>
+            <a id="pasar-cotizacion" class="btn btn-linea" href="contacto.html#cotizacion" hidden>Pasar este cálculo a la cotización</a>
+          </div>
+        </div>
+        <p class="aviso">Es una estimación referencial. No incluye arena, mano de obra ni flete; confirma las cantidades con tu maestro de obra.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="container pie-fila">
+      <section class="pie-columna" aria-labelledby="pie-marca">
+        <h2 id="pie-marca">Ferretería Huayna Obras</h2>
+        <p>Todo para tu obra, en un solo lugar.</p>
+      </section>
+      <section class="pie-columna" aria-labelledby="pie-datos">
+        <h2 id="pie-datos">Visítanos</h2>
+        <address>Av. Los Constructores 000, El Tambo, Huancayo<br>(dirección ficticia)</address>
+        <a href="https://wa.me/51900000000?text=Hola%2C%20quiero%20cotizar%20materiales%20para%20mi%20obra" target="_blank" rel="noopener">WhatsApp 900 000 000 (ficticio)<span class="visually-hidden">, se abre en otra pestaña</span></a>
+      </section>
+      <nav class="pie-columna" aria-label="Enlaces del pie">
+        <h2>Atajos</h2>
+        <ul>
+          <li><a href="catalogo.html#calculadora">Calculadora de muros</a></li>
+          <li><a href="contacto.html#cotizacion">Pedir cotización</a></li>
+          <li><a href="faq.html">Preguntas frecuentes</a></li>
+          <li><a href="galeria.html#creditos">Créditos de imágenes</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="container pie-legal">Empresa ficticia creada para el curso Desarrollo Web I (2026). Precios, datos y personas son inventados con fines académicos.</p>
+  </footer>
+  <aside aria-label="Cotización y contacto rápido">
+  <div class="dock">
+    <button type="button" class="btn btn-accion dock-cot" data-abrir-cot aria-haspopup="dialog">Mi cotización <span class="dock-n" data-cot-n>0</span><span class="visually-hidden"> productos en la lista</span></button>
+    <a class="btn btn-wa" href="https://wa.me/51900000000?text=Hola%2C%20quiero%20cotizar%20materiales%20para%20mi%20obra" target="_blank" rel="noopener">WhatsApp<span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+  </div>
+  <p id="aviso-cot" class="toast-cot" role="status"></p>
+  <dialog id="panel-cot" class="panel-cot" aria-labelledby="panel-cot-titulo">
+    <div class="panel-caja">
+      <div class="panel-cab">
+        <h2 id="panel-cot-titulo">Mi cotización</h2>
+        <button type="button" class="btn btn-light" data-cerrar-cot>Cerrar</button>
+      </div>
+      <div id="panel-cot-cuerpo" class="panel-cuerpo"></div>
+      <div class="panel-pie">
+        <p class="panel-total">Total referencial: <strong id="panel-cot-total">S/ 0.00</strong></p>
+        <div class="panel-acciones" hidden>
+          <button type="button" class="btn btn-linea" data-vaciar-cot>Vaciar lista</button>
+          <a class="btn btn-accion" href="contacto.html?cotizacion=1#cotizacion">Pedir cotización formal</a>
+        </div>
+        <p class="panel-nota">Precios referenciales. El total no incluye reparto. La lista se guarda solo en este navegador.</p>
+      </div>
+    </div>
+  </dialog>
+  </aside>
+</body>
+</html>

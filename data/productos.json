@@ -1,0 +1,152 @@
+{
+  "moneda": "PEN",
+  "nota": "Precios ficticios con fines académicos.",
+  "productos": [
+    {
+      "id": "cemento-portland",
+      "nombre": "Cemento Portland bolsa 42,5 kg",
+      "categoria": "Cemento y agregados",
+      "precio": 31,
+      "unidad": "bolsa",
+      "descripcion": "Cemento de uso general para asentar ladrillos, tarrajear y preparar concreto.",
+      "imagen": "cemento-portland",
+      "alt": "Ilustración de referencia: bolsa de cemento Portland de 42,5 kilos",
+      "oferta": true,
+      "precioAnterior": 34
+    },
+    {
+      "id": "arena-gruesa",
+      "nombre": "Arena gruesa (m³)",
+      "categoria": "Cemento y agregados",
+      "precio": 70,
+      "unidad": "m³",
+      "descripcion": "Arena para mortero de asentado y concreto. Se vende por metro cúbico.",
+      "imagen": "arena-gruesa",
+      "alt": "Ilustración de referencia: montículo de arena gruesa con una pala clavada",
+      "oferta": false
+    },
+    {
+      "id": "piedra-chancada",
+      "nombre": "Piedra chancada ½\" (m³)",
+      "categoria": "Cemento y agregados",
+      "precio": 85,
+      "unidad": "m³",
+      "descripcion": "Agregado grueso de media pulgada para concreto de columnas, vigas y losas.",
+      "imagen": "piedra-chancada",
+      "alt": "Ilustración de referencia: montículo de piedra chancada de color gris",
+      "oferta": false
+    },
+    {
+      "id": "fierro-corrugado",
+      "nombre": "Fierro corrugado ½\" (varilla 9 m)",
+      "categoria": "Fierro y ladrillos",
+      "precio": 39,
+      "unidad": "varilla",
+      "descripcion": "Varilla corrugada de media pulgada para reforzar elementos de concreto armado.",
+      "imagen": "fierro-corrugado",
+      "alt": "Ilustración de referencia: atado de varillas de fierro corrugado",
+      "oferta": true,
+      "precioAnterior": 42
+    },
+    {
+      "id": "ladrillo-king-kong",
+      "nombre": "Ladrillo King Kong 18 huecos (millar)",
+      "categoria": "Fierro y ladrillos",
+      "precio": 1050,
+      "unidad": "millar",
+      "descripcion": "Ladrillo de arcilla para muros portantes y cercos. Precio por mil unidades.",
+      "imagen": "ladrillo-king-kong",
+      "alt": "Ilustración de referencia: pila de ladrillos King Kong de 18 huecos",
+      "oferta": false
+    },
+    {
+      "id": "ladrillo-pandereta",
+      "nombre": "Ladrillo pandereta (millar)",
+      "categoria": "Fierro y ladrillos",
+      "precio": 780,
+      "unidad": "millar",
+      "descripcion": "Ladrillo liviano para tabiques que dividen ambientes y no cargan peso.",
+      "imagen": "ladrillo-pandereta",
+      "alt": "Ilustración de referencia: pila de ladrillos pandereta de huecos horizontales",
+      "oferta": false
+    },
+    {
+      "id": "alambre-16",
+      "nombre": "Alambre n.° 16 (kg)",
+      "categoria": "Fierro y ladrillos",
+      "precio": 6,
+      "unidad": "kg",
+      "descripcion": "Alambre negro para amarrar el fierro de columnas, vigas y losas.",
+      "imagen": "alambre-16",
+      "alt": "Ilustración de referencia: rollo de alambre de amarre",
+      "oferta": false
+    },
+    {
+      "id": "tubo-pvc",
+      "nombre": "Tubo PVC desagüe 4\" (3 m)",
+      "categoria": "Gasfitería y electricidad",
+      "precio": 26,
+      "unidad": "tubo",
+      "descripcion": "Tubo de cuatro pulgadas y tres metros para redes de desagüe.",
+      "imagen": "tubo-pvc",
+      "alt": "Ilustración de referencia: tres tubos de PVC gris para desagüe",
+      "oferta": false
+    },
+    {
+      "id": "cable-electrico",
+      "nombre": "Cable eléctrico 2,5 mm² (m)",
+      "categoria": "Gasfitería y electricidad",
+      "precio": 2.2,
+      "unidad": "m",
+      "descripcion": "Conductor de cobre para circuitos de la vivienda. Se vende por metro.",
+      "imagen": "cable-electrico",
+      "alt": "Ilustración de referencia: rollo de cable eléctrico rojo",
+      "oferta": false
+    },
+    {
+      "id": "interruptor-simple",
+      "nombre": "Interruptor simple",
+      "categoria": "Gasfitería y electricidad",
+      "precio": 7,
+      "unidad": "unidad",
+      "descripcion": "Interruptor de una tecla para controlar un punto de luz.",
+      "imagen": "interruptor-simple",
+      "alt": "Ilustración de referencia: interruptor de pared blanco de una tecla",
+      "oferta": false
+    },
+    {
+      "id": "pintura-latex",
+      "nombre": "Pintura látex blanca (galón)",
+      "categoria": "Pinturas y herramientas",
+      "precio": 58,
+      "unidad": "galón",
+      "descripcion": "Pintura a base de agua para muros interiores. Color blanco.",
+      "imagen": "pintura-latex",
+      "alt": "Ilustración de referencia: balde de pintura látex blanca con una brocha",
+      "oferta": true,
+      "precioAnterior": 64
+    },
+    {
+      "id": "martillo-carpintero",
+      "nombre": "Martillo carpintero",
+      "categoria": "Pinturas y herramientas",
+      "precio": 28,
+      "unidad": "unidad",
+      "descripcion": "Martillo con uña para clavar y retirar clavos en encofrados y trabajos en madera.",
+      "imagen": "martillo-carpintero",
+      "alt": "Ilustración de referencia: martillo de carpintero con mango de madera",
+      "oferta": false
+    },
+    {
+      "id": "carretilla-buggy",
+      "nombre": "Carretilla buggy",
+      "categoria": "Pinturas y herramientas",
+      "precio": 210,
+      "unidad": "unidad",
+      "descripcion": "Carretilla de tolva amplia para trasladar mezcla, arena y piedra en obra.",
+      "imagen": "carretilla-buggy",
+      "alt": "Ilustración de referencia: carretilla buggy azul de una rueda",
+      "oferta": false
+    }
+  ]
+}
